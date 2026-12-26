@@ -30,6 +30,8 @@ export type App = {
   facts: { figure: string; label: string }[]
   builtWith: string[]
   live: string
+  /** Words on the button. Left out, it says "Open" and the name. */
+  button?: string
   code: string
   image: string
   imageAlt: string
@@ -71,6 +73,24 @@ export const apps: App[] = [
     image: '/apps/interview-labs.png',
     imageAlt: 'Interview labs stepping through Two Sum II, with the pointers i and j shown under the list',
     colour: 'paper',
+  },
+  {
+    id: 'taranga',
+    name: 'Taranga',
+    what: 'A macOS-style dock, menu bar and search for Windows 10 and 11. Icons rise in a wave under the pointer, and minimised windows flow into the dock. Free and open source.',
+    how: 'Written in Rust with its own painter, down to the pixels, so there is no browser or framework underneath. It sleeps until something happens, updates itself, and gives the Windows taskbar back even if it is killed.',
+    facts: [
+      { figure: '1.5 MB', label: 'one file, nothing to install' },
+      { figure: '3 ms', label: 'to paint a frame of the dock' },
+      { figure: 'GPL', label: 'open source, contributions welcome' },
+    ],
+    builtWith: ['Rust', 'Win32', 'Desktop Window Manager', 'GitHub Actions'],
+    live: 'https://github.com/santoshmanaguli/taranga/releases/latest',
+    button: 'Download Taranga',
+    code: 'https://github.com/santoshmanaguli/taranga',
+    image: '/apps/taranga.png',
+    imageAlt: 'A desktop with Taranga: menu bar and control centre at the top, and the dock with its icons raised in a wave',
+    colour: 'turmeric',
   },
 ]
 
@@ -133,5 +153,5 @@ export const skills = [
   { group: 'Frontend', items: ['Vue.js', 'Vuex', 'Vuetify', 'React', 'Redux', 'Next.js', 'Angular', 'TypeScript', 'JavaScript'] },
   { group: 'Backend', items: ['Node.js', 'PostgreSQL', 'REST APIs', 'C#'] },
   { group: 'AI and payments', items: ['OpenAI API', 'MCP', 'Stripe'] },
-  { group: 'Tools', items: ['Git', 'Vite', 'Vercel', 'Tailwind CSS', 'SCSS', 'Highcharts'] },
+  { group: 'Tools', items: ['Git', 'GitHub Actions', 'Vite', 'Vercel', 'Tailwind CSS', 'SCSS', 'Highcharts'] },
 ]

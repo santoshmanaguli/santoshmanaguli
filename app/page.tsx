@@ -38,7 +38,7 @@ export default function Home() {
                 <p className="lead">{app.what}</p>
                 <p>{app.how}</p>
                 <div className="actions">
-                  <a className="button" href={app.live} target="_blank" rel="noopener noreferrer">Open {app.name}</a>
+                  <a className="button" href={app.live} target="_blank" rel="noopener noreferrer">{app.button ?? `Open ${app.name}`}</a>
                   <a href={app.code} target="_blank" rel="noopener noreferrer">Read the code</a>
                 </div>
               </div>
