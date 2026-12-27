@@ -80,7 +80,7 @@ export const apps: App[] = [
     what: 'A macOS-style dock, menu bar and search for Windows 10 and 11. Icons rise in a wave under the pointer, windows flow in and out of the dock, and Mission Control shows them all at once. Free and open source.',
     how: 'Written in Rust with its own painter, down to the pixels, so there is no browser or framework underneath. It sleeps until something happens, updates itself, and gives the Windows taskbar back even if it is killed.',
     facts: [
-      { figure: '1.5 MB', label: 'one file, nothing to install' },
+      { figure: '1.6 MB', label: 'one file, nothing to install' },
       { figure: '3 ms', label: 'to paint a frame of the dock' },
       { figure: 'GPL', label: 'open source, contributions welcome' },
     ],
